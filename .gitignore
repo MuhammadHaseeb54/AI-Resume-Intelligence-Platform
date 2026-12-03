@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Next.js build artifacts
+.next/
+frontend/.next/
+out/
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.venv/
+venv/
+
+# Secrets & local database files
+.env
+backend/.env
+frontend/.env.local
+*.sqlite3
+backend/resume_db.sqlite3
+
+# OS & Editor files
+.DS_Store
+Thumbs.db
