@@ -1,0 +1,7 @@
+package.json
+package-lock.json
+Dockerfile
+__pycache__/
+*.pyc
+*.sqlite3
+.env
